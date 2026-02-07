@@ -2,16 +2,6 @@
 
 An interactive Python visualizer for exploring the chaotic dynamics of the three-body problem with real-time parameter adjustment and beautiful visualizations.
 
-![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
-![License](https://img.shields.io/badge/license-MIT-green.svg)
-![Matplotlib](https://img.shields.io/badge/matplotlib-3.5+-orange.svg)
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Physics-Gravitational_Dynamics-blueviolet" />
-  <img src="https://img.shields.io/badge/Math-Chaos_Theory-red" />
-  <img src="https://img.shields.io/badge/Algorithm-Velocity_Verlet-yellow" />
-</p>
-
 ## 📖 Overview
 
 The three-body problem is one of the most famous unsolved problems in classical mechanics. While Isaac Newton solved the two-body problem in the 1600s, Henri Poincaré proved in the 1890s that no general analytical solution exists for three bodies. This simulator allows you to explore the rich, chaotic dynamics of this system through interactive numerical simulation.
